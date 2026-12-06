@@ -1,0 +1,61 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+cust_0001,uniq_0001,30130,belo horizonte,MG
+cust_0002,uniq_0002,90010,porto alegre,RS
+cust_0003,uniq_0003,01310,sao paulo,SP
+cust_0004,uniq_0004,01310,sao paulo,SP
+cust_0005,uniq_0005,50010,recife,PE
+cust_0006,uniq_0006,30130,belo horizonte,MG
+cust_0007,uniq_0007,01310,sao paulo,SP
+cust_0008,uniq_0008,01310,sao paulo,SP
+cust_0009,uniq_0009,01310,sao paulo,SP
+cust_0010,uniq_0010,90010,porto alegre,RS
+cust_0011,uniq_0011,20040,rio de janeiro,RJ
+cust_0012,uniq_0012,20040,rio de janeiro,RJ
+cust_0013,uniq_0013,80010,curitiba,PR
+cust_0014,uniq_0014,80010,curitiba,PR
+cust_0015,uniq_0015,90010,porto alegre,RS
+cust_0016,uniq_0016,01310,sao paulo,SP
+cust_0017,uniq_0017,70040,brasilia,DF
+cust_0018,uniq_0018,01310,sao paulo,SP
+cust_0019,uniq_0019,01310,sao paulo,SP
+cust_0020,uniq_0020,30130,belo horizonte,MG
+cust_0021,uniq_0021,01310,sao paulo,SP
+cust_0022,uniq_0022,20040,rio de janeiro,RJ
+cust_0023,uniq_0023,01310,sao paulo,SP
+cust_0024,uniq_0024,40010,salvador,BA
+cust_0025,uniq_0025,50010,recife,PE
+cust_0026,uniq_0026,30130,belo horizonte,MG
+cust_0027,uniq_0027,01310,sao paulo,SP
+cust_0028,uniq_0028,01310,sao paulo,SP
+cust_0029,uniq_0029,69005,manaus,AM
+cust_0030,uniq_0030,40010,salvador,BA
+cust_0031,uniq_0031,01310,sao paulo,SP
+cust_0032,uniq_0032,40010,salvador,BA
+cust_0033,uniq_0033,13010,campinas,SP
+cust_0034,uniq_0034,90010,porto alegre,RS
+cust_0035,uniq_0035,70040,brasilia,DF
+cust_0036,uniq_0036,01310,sao paulo,SP
+cust_0037,uniq_0037,01310,sao paulo,SP
+cust_0038,uniq_0038,01310,sao paulo,SP
+cust_0039,uniq_0039,13010,campinas,SP
+cust_0040,uniq_0040,90010,porto alegre,RS
+cust_0041,uniq_0041,90010,porto alegre,RS
+cust_0042,uniq_0042,80010,curitiba,PR
+cust_0043,uniq_0043,40010,salvador,BA
+cust_0044,uniq_0044,13010,campinas,SP
+cust_0045,uniq_0045,01310,sao paulo,SP
+cust_0046,uniq_0046,40010,salvador,BA
+cust_0047,uniq_0047,01310,sao paulo,SP
+cust_0048,uniq_0048,13010,campinas,SP
+cust_0049,uniq_0001,20040,rio de janeiro,RJ
+cust_0050,uniq_0002,01310,sao paulo,SP
+cust_0051,uniq_0003,30130,belo horizonte,MG
+cust_0052,uniq_0004,90010,porto alegre,RS
+cust_0053,uniq_0005,50010,recife,PE
+cust_0054,uniq_0006,13010,campinas,SP
+cust_0055,uniq_0007,20040,rio de janeiro,RJ
+cust_0056,uniq_0008,80010,curitiba,PR
+cust_0057,uniq_0009,01310,sao paulo,SP
+cust_0058,uniq_0010,80010,curitiba,PR
+cust_0059,uniq_0011,30130,belo horizonte,MG
+cust_0060,uniq_0012,13010,campinas,SP

@@ -1,0 +1,17 @@
+product_id,product_category_name,product_name_lenght,product_description_lenght,product_photos_qty,product_weight_g,product_length_cm,product_height_cm,product_width_cm
+prod_00_0,beleza_saude,45,320,3,600,25,12,18
+prod_00_1,beleza_saude,45,320,3,600,25,12,18
+prod_01_0,cama_mesa_banho,45,320,3,750,25,12,18
+prod_01_1,cama_mesa_banho,45,320,3,750,25,12,18
+prod_02_0,relogios_presentes,45,320,3,900,25,12,18
+prod_02_1,relogios_presentes,45,320,3,900,25,12,18
+prod_03_0,informatica_acessorios,45,320,3,1050,25,12,18
+prod_03_1,informatica_acessorios,45,320,3,1050,25,12,18
+prod_04_0,esporte_lazer,45,320,3,1200,25,12,18
+prod_04_1,esporte_lazer,45,320,3,1200,25,12,18
+prod_05_0,moveis_decoracao,45,320,3,1350,25,12,18
+prod_05_1,moveis_decoracao,45,320,3,1350,25,12,18
+prod_06_0,moveis_escritorio,45,320,3,1500,25,12,18
+prod_06_1,moveis_escritorio,45,320,3,1500,25,12,18
+prod_07_0,telefonia,45,320,3,1650,25,12,18
+prod_07_1,telefonia,45,320,3,1650,25,12,18
