@@ -2,13 +2,19 @@
 
 from __future__ import annotations
 
+import sys
 import uuid
+from pathlib import Path
 from typing import Any
 
 import pandas as pd
 import streamlit as st
 
-from frontend import client
+_PROJECT_ROOT = str(Path(__file__).resolve().parents[1])
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from frontend import client  # noqa: E402
 
 st.set_page_config(
     page_title="Enterprise Retail Insights Agent",
