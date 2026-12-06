@@ -10,7 +10,7 @@ import httpx
 
 def default_api_base_url() -> str:
     """Return configured backend URL."""
-    return os.getenv("API_BASE_URL", "http://localhost:8000").rstrip("/")
+    return os.getenv("API_BASE_URL", "http://127.0.0.1:8000").rstrip("/")
 
 
 def fetch_health(base_url: str, timeout: float = 5.0) -> dict[str, Any]:
