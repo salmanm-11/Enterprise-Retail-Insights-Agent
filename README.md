@@ -78,6 +78,20 @@ flowchart TD
 
 ---
 
+## RAG Pipeline & Document Knowledge Base
+
+The unstructured retrieval subsystem ([src/rag/](src/rag/)) grounds policy, SLA, and regional-context questions in **18 synthetic markdown documents** indexed into **72 section-aware chunks**.
+
+| Stage | Module | Details |
+| :--- | :--- | :--- |
+| **1. Document Corpus** | `docs/` | **10 Policies & FAQs** (`docs/policies/`: return/refund SLAs, shipping SLAs, installments, VIP loyalty, seller commissions & probation, support escalation, LGPD privacy, fraud rules, electronics warranty, FAQ) + **8 Regional/Category Reports** (`docs/regional_reports/`: SP, RJ, MG, South, Northeast, North/Center-West, Q4 peak post-mortem, category margin/damage benchmarks) |
+| **2. Markdown-Aware Chunking** | [src/rag/chunker.py](src/rag/chunker.py) | Splits on `##` headings first, subdivides oversized sections (`max_chars=850`, `overlap=120`) at paragraph/sentence boundaries, and prefixes `[Title \| Section]` while tracking `chunk_id`, `source`, `doc_id`, `section`, and `category` |
+| **3. Embeddings** | [src/rag/embeddings.py](src/rag/embeddings.py) | **Live mode:** `gemini-embedding-001` via `google-genai` (`task_type="RETRIEVAL_DOCUMENT"` for indexing, `"RETRIEVAL_QUERY"` for search). **Offline/CI mode:** 384-dim L2-normalized `DeterministicLocalEmbeddings` |
+| **4. Vector Store & Search** | [src/rag/vector_store.py](src/rag/vector_store.py) | Persistent **Chroma** collections (`hnsw:space="cosine"`), namespace-isolated per embedding provider (`retail_docs_gemini` / `retail_docs_local`), returning top-$k$ (`TOP_K_RESULTS=4`) chunks with similarity scores and source metadata |
+| **5. Injection Sanitization** | [src/rag/sanitizer.py](src/rag/sanitizer.py) | Scans retrieved text on every query, replaces suspicious instruction lines with `[BLOCKED_SUSPICIOUS_INSTRUCTION]`, flags `injection_detected`, and wraps chunks in `<document_data trust="untrusted_data_only">` tags |
+
+---
+
 ## Engineering Design Decisions & Trade-offs
 
 1. **AST-Level SQL Validation (`sqlglot`) + Engine Read-Only Mode vs. Regex-Only Prompts**
